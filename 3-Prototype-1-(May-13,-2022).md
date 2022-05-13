@@ -28,6 +28,9 @@ After finally getting the emoji splitting to work, I ended up with this non-func
 
 ![image](https://user-images.githubusercontent.com/71299609/168385523-ec318f84-f21a-4aeb-95a1-5d14a703a6ce.png)
 
+Added input field that stores the clicked emojis. Once player clicks on emoji, the emoji is removed from the keyboard:
+
+![image](https://user-images.githubusercontent.com/71299609/168388888-f9043fd2-8a0f-41b2-873b-94de971425d9.png)
 
 
 
