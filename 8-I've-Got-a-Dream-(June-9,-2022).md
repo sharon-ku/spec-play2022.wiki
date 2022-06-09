@@ -18,3 +18,24 @@ I also couldn't get [Tangled's song](https://www.youtube.com/watch?v=zi5Z6rNU9Hw
 - Add a "Send" button
 - Clear message once sent the message
 - Generate random response message
+
+# 1hr Later, How It's Looking
+![image](https://user-images.githubusercontent.com/71299609/172932928-1bf61e54-6bad-41ec-bdbc-16532657c8df.png)
+
+What I've done:
+- Added the Send button
+- Displayed random NPC emoji reaction after each sent message
+
+What's next:
+- Add a speech bubble to accompany the NPC reaction
+- Add a body to the person
+
+Thoughts:
+- Maybe I should use a canvas to display the people? But then... I don't feel like it because it's more troublesome to adapt it to mobile devices, ugh. p5 is especially slow on mobile devices and I haven't found an ingenious way to make it easily scalable.
+
+5 Minutes of Goooogling Later:
+- Consider using this?
+- https://pixijs.com/
+
+Hmm, can use this for sounds?
+- https://github.com/goldfire/howler.js
