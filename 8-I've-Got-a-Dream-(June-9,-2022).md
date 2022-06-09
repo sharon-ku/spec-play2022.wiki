@@ -3,6 +3,9 @@ I had a dream last night of the game in a near-finished state:
 
 A 3D world where the user from a first-person perspective approaches people in a room and talk to them in emoji. The people are bubble-headed emoji-faced characters. There was no conversation history on the side, though these characters are very animated with their movement and "facial" (emoji) expressions. The first-person POV is from within the helmet, so maybe we get a fish-eye perspective too (if not too complicated---probably too complicated to do). 
 
+![CCF_000202](https://user-images.githubusercontent.com/71299609/172938949-4f1f474a-88e9-4a28-a42b-341151ba4aa3.jpg)
+
+
 So... what does this mean for my game? 
 Should I turn it into a Unity game? 
 I will ditch the conversation history section, to extend the ability to talk to numerous people.
