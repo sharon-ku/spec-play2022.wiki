@@ -42,3 +42,25 @@ Thoughts:
 
 Hmm, can use this for sounds?
 - https://github.com/goldfire/howler.js
+
+---
+
+# I'm Getting Carried Away.
+
+---
+
+# What I Should Really Be Focusing On
+
+Generating NPC emoji-responses
+
+For the NPC facial expressions, I have currently divided them into 2 arrays: positive-emojis and negative-emojis. Since these only contain facial expressions, should I have a bigger array called "other-emojis," home to all the non-facial-expression emojis? Hmm, that sounds like a good plan. Then the response can contain a mix of facial expressions pertaining to the positive or negative categories, mixed in with some "other-emoji"s here and there for added randomness.
+
+How long should the responses be? 1-5 emojis seem like a good length. Any longer than that, and it might be an overwhelming concoction of emojis.
+
+Alrighty, so the plan is:
+- Create "other-emojis" array
+- After each message sent, randomly pick whether the NPC will respond positively or negatively.
+- If positive: generate positive facial expression + positive response (combination of emojis from "positive-emojis" and "other-emojis" arrays --> total of 1-5 emojis).
+- If negative: get the negative counterpart.
+
+
