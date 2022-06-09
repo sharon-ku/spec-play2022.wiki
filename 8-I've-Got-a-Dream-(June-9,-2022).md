@@ -77,4 +77,4 @@ I feel good stopping here for today because it finally feels like I've reached t
 - Add more characters
 - Bring life to the characters (body, animation)
 - Add a background image so there's more context
-
+- Mobile friendliness?
