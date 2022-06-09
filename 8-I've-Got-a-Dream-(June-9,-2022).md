@@ -63,4 +63,18 @@ Alrighty, so the plan is:
 - If positive: generate positive facial expression + positive response (combination of emojis from "positive-emojis" and "other-emojis" arrays --> total of 1-5 emojis).
 - If negative: get the negative counterpart.
 
+# Done Coding for Today (5:24 PM)
+![image](https://user-images.githubusercontent.com/71299609/172948196-ae50d710-e8d4-406c-b66e-c69dc7c2d24a.png)
+
+Hoho! The NPC knows how to speak now. I've decreased the message string length to 4 emojis max because even 5 led to some weird messages that required too much brainpower to piece together. 
+
+# What's Next
+
+I feel good stopping here for today because it finally feels like I've reached the midpoint of this project. I've reached the point where I can test the keyboard, see how people feel about the NPC's responses, and see how they feel about the affordances.
+
+- Test how people feel about this prototype
+- Add style and flair
+- Add more characters
+- Bring life to the characters (body, animation)
+- Add a background image so there's more context
 
