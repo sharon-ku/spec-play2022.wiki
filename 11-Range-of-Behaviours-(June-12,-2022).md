@@ -9,8 +9,8 @@ With that in mind, I analyzed the facial emojis that are at my disposal and I cr
 - neutral
 - surprised
 - bored/annoyed
-- irritated (to a degree that causes sickness)
 - sad
+- sick
 - angry
 
 ^These categories are ordered with extreme emotions on the ends.
