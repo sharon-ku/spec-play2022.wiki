@@ -3,5 +3,8 @@ I'm watching the rain pound the floor with the force of ice pellets. The breeze 
 4:15 PM: Oh, the outside world is quieting down now. Gentle beads of rain hang on to the power lines. It's time to continue my coding.
 
 
+# Coding updates (June 16, 2022 @5:02 PM)
 
+- To improve user experience, I added the ability to undo an emoji using the backspace or delete key. 
+- I also constrained the number of emojis that can be inputted so that it doesn't exceed the size of the input bubble.
 
