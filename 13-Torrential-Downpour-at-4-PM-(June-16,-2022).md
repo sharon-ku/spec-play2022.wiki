@@ -1,0 +1,7 @@
+I'm watching the rain pound the floor with the force of ice pellets. The breeze and petrichor are seeping in through my window. The weather is very active today. The sky is a blanket of white. The thunder is rampaging, growling. No sight of lightning yet. My room has suddenly been engulfed in darkness and I find myself enjoying this moody outburst, disrupting my coding session. 
+
+4:15 PM: Oh, the outside world is quieting down now. Gentle beads of rain hang on to the power lines. It's time to continue my coding.
+
+
+
+
