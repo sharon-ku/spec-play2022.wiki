@@ -28,3 +28,5 @@ Using PixiJS, I've figured out a few things:
 - how to move that circle
 - how to display text and style it (there are so many more styling options in Pixi than in p5)
 - ta daaaa!
+
+As you can see in the screenshot above, I successfully transferred the JS code into the Pixi canvas, where I have a moving emoji NPC now!
