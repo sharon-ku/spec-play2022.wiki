@@ -27,3 +27,11 @@ See below, soccer ball key has a white background to indicate I am hovering over
 - Add branding to make the game look *pwetty*
 - Add more personality to NPC
 - Give NPC a body
+
+---
+
+# Canvas tweaking
+
+I centred the canvas and adjusted its size. The large background NPC is no longer there.
+
+![image](https://user-images.githubusercontent.com/71299609/174459195-8996163e-7adf-418b-801a-b999a3c1f482.png)
