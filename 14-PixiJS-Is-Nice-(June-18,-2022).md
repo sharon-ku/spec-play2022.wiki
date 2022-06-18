@@ -15,3 +15,4 @@ I have created a list of benefits/disadvantages that I will keep for future refe
 
 # Cons
 - documentation is not linked with examples (examples and code explanations are separated)
+- no built-in function to constrain movement
