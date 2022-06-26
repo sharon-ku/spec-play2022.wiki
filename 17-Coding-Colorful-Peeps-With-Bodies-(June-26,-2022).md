@@ -29,7 +29,7 @@ Ahhhh the bulby emoji bodies look so good, so inviting. Replacing the floating h
 # Next Up
 
 - Have emoji face the direction they're heading (using scale)
-- Extend clicking bubble to whole body.
+- Extend clicking area to whole body (right now, you can only click on head to launch the Emogi keyboard).
 
 # Oh My Gosh
 
@@ -39,3 +39,7 @@ Now I'm falling more and more in love with these Emogi NPCs:
 
 ![image](https://user-images.githubusercontent.com/71299609/175832978-c7e6d825-c66f-4c97-b753-7ac020d0d320.png)
 
+That emoji having a crisis in the corner is somehow so relatable yet cute:
+(that's me at parties)
+
+![image](https://user-images.githubusercontent.com/71299609/175833152-f912b1db-dcff-4489-a0a6-46c1ef2dd036.png)
