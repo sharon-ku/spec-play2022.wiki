@@ -19,3 +19,23 @@ The bodies had to clearly indicate which direction it is facing. Thus, the final
 I added a body to the people. They have colorful bodies too now, look:
 
 ![image](https://user-images.githubusercontent.com/71299609/175832250-892e0c3b-c9c5-4d19-9c7e-c6065539f562.png)
+
+---
+
+# How I Feel
+
+Ahhhh the bulby emoji bodies look so good, so inviting. Replacing the floating heads really upped the appearance of the game. I think now it's clearer that the heads are NPCs and not the typical Messenger reacts. These adorable NPCs are filled with purpose now.
+
+# Next Up
+
+- Have emoji face the direction they're heading (using scale)
+- Extend clicking bubble to whole body.
+
+# Oh My Gosh
+
+All I did was add scale to make the emojis face the direction they're walking towards. Somehow that brought so much more life to the NPCs. I was glad that using "scale" also worked for the emoji faces!
+
+Now I'm falling more and more in love with these Emogi NPCs:
+
+![image](https://user-images.githubusercontent.com/71299609/175832978-c7e6d825-c66f-4c97-b753-7ac020d0d320.png)
+
