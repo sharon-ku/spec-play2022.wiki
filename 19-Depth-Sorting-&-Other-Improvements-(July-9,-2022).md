@@ -15,6 +15,7 @@ Same day, advancing ahead!
 I FINALLY figured out how to round the speech bubbles. Lots of figuring-out is getting done today. One would assume that rounding a rectangle would be easy to do in Pixi, but the shape drawing functions don't have a way to dynamically update the corner radius after defining a rectangle. So I had to do some backwards tricks where I set a default width, height, and corner radius, then later adjust the width and height without touching the radius. Basically... the radius is stuck at its initial state and cannot be changed late.
 
 Here's how it looks:
+
 ![image](https://user-images.githubusercontent.com/71299609/178123437-36541718-a524-4718-add8-0e8c4b358071.png)
 
 
